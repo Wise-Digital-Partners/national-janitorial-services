@@ -1,2 +1,15 @@
 [build]
 publish = "public"
+
+[context.lbj-staging-links-qa]
+command = """test "$GATSBY_SANITY_DATASET" = staging && echo 'LBJ Gatsby dataset: staging' && npm run build"""
+
+[context.lbj-staging-links-qa.environment]
+GATSBY_SANITY_DATASET = "staging"
+NODE_VERSION = "18.19.0"
+YARN_VERSION = "1.22.22"
+
+[[headers]]
+for = "/*"
+[headers.values]
+X-Robots-Tag = "noindex, nofollow"
