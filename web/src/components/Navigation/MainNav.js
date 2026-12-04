@@ -77,10 +77,6 @@ const menuItems = [
         link: "/hoa-cleaning-services/",
       },
       {
-        title: "Office Cleaning Services",
-        link: "/office-cleaning-services/",
-      },
-      {
         title: "Office Buildings",
         link: "/office-building-cleaning/",
       },
