@@ -1,6 +1,7 @@
 import React from "react";
 import { graphql } from "gatsby";
 import { GatsbyImage } from "gatsby-plugin-image";
+import Link from "gatsby-plugin-transition-link";
 
 import Layout from "../components/Layout";
 import SearchEngineOptimization from "../components/SEO";
@@ -28,7 +29,7 @@ const Page = ({ data }) => {
    return (
       <Layout navigationStyle="standard" headerLinkColor="" headerHasBorder={false}>
          <SearchEngineOptimization
-            title="Commercial Cleaning Company | Long Beach Janitorial"
+            title="Commercial Cleaning Company: How to Choose in Long Beach | LBJ"
             description="Top-rated commercial cleaning company serving Long Beach businesses. Fully licensed and insured. Schedule a 30 Minute Site Consultation today!"
             openGraphImage={data.openGraphImage.publicURL}
             twitterOpenGraphImage={data.twitterOpenGraphImage.publicURL}
@@ -39,7 +40,7 @@ const Page = ({ data }) => {
             image={data.heroStacked.childImageSharp.gatsbyImageData}
             backgroundFixed={true}
             imageMaxHeight="max-h-[468px]"
-            heading="Long Beach Commercial Cleaning Company"
+            heading="How to Choose a Commercial Cleaning Company in Long Beach"
             subtext="High-caliber cleaning for your commercial space."
             textMaxWidth="max-w-4xl"
          />
@@ -63,9 +64,26 @@ const Page = ({ data }) => {
          <CitablePassage itemType="https://schema.org/Service">
            <p className="mb-0" itemProp="description">
              Commercial office cleaning encompasses targeted sanitation, hard surface maintenance, and waste removal designed to minimize workplace pathogen transmission. Serving over 100 Southern California accounts across 5+ years of experience,{" "}
-             <a href="https://longbeachjanitorial.com/commercial-cleaning-company/" className="text-link font-bold">Long Beach Janitorial</a> deploys licensed and insured technicians using EPA-registered disinfectants aligned with CDC sanitation protocols.
+             Long Beach Janitorial deploys licensed and insured technicians using EPA-registered disinfectants aligned with CDC sanitation protocols.
            </p>
          </CitablePassage>
+
+         <section className="py-8">
+        <div className="container">
+          <ul className="styled-list mb-0">
+            <li>
+              <Link fade to="/commercial-cleaning-long-beach/" className="text-link font-bold">
+                commercial cleaning in Long Beach and the Gateway Cities
+              </Link>
+            </li>
+            <li>
+              <Link fade to="/" className="text-link font-bold">
+                commercial cleaning in Long Beach
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </section>
 
          <section className="bg-gray-50 py-14 md:py-18">
             <div className="container">

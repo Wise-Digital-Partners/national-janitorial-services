@@ -66,7 +66,7 @@ const Page = ({ data }) => {
   return (
     <Layout navigationStyle="standard" headerLinkColor="" headerHasBorder={false}>
       <SearchEngineOptimization
-        title="Commercial Cleaners in Long Beach, CA | Licensed & Insured"
+        title="Commercial Cleaning in Long Beach & Gateway Cities | LBJ"
         description="Licensed and insured commercial cleaners serving Long Beach offices, medical facilities, and warehouses. 100+ businesses served. Schedule a site consultation."
         openGraphImage={data.openGraphImage.publicURL}
         twitterOpenGraphImage={data.twitterOpenGraphImage.publicURL}
@@ -76,7 +76,7 @@ const Page = ({ data }) => {
         image={data.heroStacked.childImageSharp.gatsbyImageData}
         backgroundFixed={true}
         imageMaxHeight="max-h-[468px]"
-        heading="Commercial Cleaning & Janitorial Services in Long Beach, CA"
+        heading="Commercial Cleaning Across Long Beach and the Gateway Cities"
         textMaxWidth="max-w-5xl"
         alt="Commercial cleaners servicing a Long Beach office building"
       />
@@ -109,6 +109,28 @@ const Page = ({ data }) => {
         </div>
       </section>
 
+      <section className="py-8">
+        <div className="container">
+          <ul className="styled-list mb-0">
+            <li>
+              <Link fade to="/" className="text-link font-bold">
+                commercial cleaning in Long Beach
+              </Link>
+            </li>
+            <li>
+              <Link fade to="/commercial-cleaning-company/" className="text-link font-bold">
+                how to choose a commercial cleaning company
+              </Link>
+            </li>
+            <li>
+              <Link fade to="/office-cleaning-services/" className="text-link font-bold">
+                office cleaning services
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <Clients className="pb-6" />
       <p className="container pb-16 text-center italic md:pb-24">
         Trusted by 100+ businesses across Long Beach and the surrounding Gateway Cities.
@@ -134,10 +156,7 @@ const Page = ({ data }) => {
             <p>
               Routine dusting, trash removal, and workspace sanitization keep desks, break rooms,
               and shared equipment presentable for staff and visitors every day.{" "}
-              <Link fade to="/office-cleaning-services/" className="text-link font-bold">
-                Office cleaning
-              </Link>{" "}
-              is the entry point for most Long Beach clients, running on a daily or weekly schedule.
+              Office cleaning is the entry point for most Long Beach clients, running on a daily or weekly schedule.
             </p>
             <p>
               It is also the easiest place to start a new relationship. We build the scope around

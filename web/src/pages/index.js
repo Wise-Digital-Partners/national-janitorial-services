@@ -2,6 +2,8 @@ import React from "react";
 import { graphql } from "gatsby";
 import { GatsbyImage, getImage } from "gatsby-plugin-image";
 
+import Link from "gatsby-plugin-transition-link";
+
 import Layout from "../components/Layout";
 import SearchEngineOptimization from "../components/SEO";
 import CitablePassage from "../components/Repeating/CitablePassage";
@@ -50,7 +52,7 @@ const Page = ({ data }) => {
   return (
     <Layout navigationStyle="overlap" headerLinkColor="" headerHasBorder={false}>
       <SearchEngineOptimization
-        title="Commercial Cleaning Long Beach, CA | Licensed & Insured | LBJ"
+        title="Commercial Cleaning Long Beach CA | Long Beach Janitorial"
         description="Professional commercial cleaning & office cleaning services in Long Beach, CA. Licensed and insured. Schedule a 30 Minute Site Consultation!"
         openGraphImage={data.openGraphImage.publicURL}
         twitterOpenGraphImage={data.twitterOpenGraphImage.publicURL}
@@ -111,7 +113,7 @@ const Page = ({ data }) => {
             </div>
             <div className="order-1 md:order-2 md:col-span-7 md:col-end-13">
               <p className="mb-4 font-bold">Fully licensed and insured | 100+ businesses served</p>
-              <h1>A Top Commercial Janitorial Services Company In Long Beach</h1>
+              <h1>Commercial Cleaning and Janitorial Services in Long Beach, CA</h1>
               <p className="mb-0">
                 Long Beach Janitorial (formerly National Janitorial Services) helps businesses stay
                 compliant, sanitary, and safe for employees and customers. We use EPA-registered
@@ -145,6 +147,23 @@ const Page = ({ data }) => {
             </p>
             <ButtonSolid as="button" modal="modal-contact" text="Get a Free Estimate" />
           </div>
+        </div>
+      </section>
+
+      <section className="py-8">
+        <div className="container">
+          <ul className="styled-list mb-0">
+            <li>
+              <Link fade to="/commercial-cleaning-long-beach/" className="text-link font-bold">
+                commercial cleaning across Long Beach and the Gateway Cities
+              </Link>
+            </li>
+            <li>
+              <Link fade to="/commercial-cleaning-company/" className="text-link font-bold">
+                how to choose a commercial cleaning company
+              </Link>
+            </li>
+          </ul>
         </div>
       </section>
 

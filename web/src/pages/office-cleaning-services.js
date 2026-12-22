@@ -1,6 +1,7 @@
 import React from "react";
 import { graphql } from "gatsby";
 import { GatsbyImage } from "gatsby-plugin-image";
+import Link from "gatsby-plugin-transition-link";
 
 import Layout from "../components/Layout";
 import SearchEngineOptimization from "../components/SEO";
@@ -52,6 +53,28 @@ const Page = ({ data }) => {
                </div>
             </div>
          </section>
+
+         <section className="py-8">
+        <div className="container">
+          <ul className="styled-list mb-0">
+            <li>
+              <Link fade to="/" className="text-link font-bold">
+                commercial cleaning in Long Beach
+              </Link>
+            </li>
+            <li>
+              <Link fade to="/commercial-cleaning-company/" className="text-link font-bold">
+                how to choose a commercial cleaning company
+              </Link>
+            </li>
+            <li>
+              <Link fade to="/commercial-cleaning-long-beach/" className="text-link font-bold">
+                service areas across Long Beach and the Gateway Cities
+              </Link>
+            </li>
+          </ul>
+        </div>
+      </section>
 
          <section className="bg-gray-50 py-14 md:py-18">
             <div className="container">

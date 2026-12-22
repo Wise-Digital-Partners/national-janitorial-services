@@ -32,7 +32,7 @@ const menuItems = [
         link: "/janitorial-cleaning-company/",
       },
       {
-        title: "Commercial Cleaning",
+        title: "Commercial Cleaning Company",
         link: "/commercial-cleaning-company/",
       },
       {
@@ -119,6 +119,11 @@ const menuItems = [
     ],
   },
   {
+    id: 4,
+    title: "Service Areas",
+    link: "/commercial-cleaning-long-beach/",
+  },
+  {
     id: 3,
     title: "About",
     link: "/about/",
@@ -135,7 +140,7 @@ const services = [
     link: "/janitorial-cleaning-company/",
   },
   {
-    title: "Commercial Cleaning",
+    title: "Commercial Cleaning Company",
     link: "/commercial-cleaning-company/",
   },
   {
