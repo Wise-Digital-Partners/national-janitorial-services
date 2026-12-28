@@ -43,11 +43,8 @@ const Page = ({ data }) => {
               <h2>Day Porter Services You Can Rely On</h2>
               <p className="mb-0">
                 Long Beach Janitorial’s day porters perform a wide variety of
-                services to fulfill your requirements. No matter the size of
-                your facility, our cleaning experts can handle it. Keep tenants
-                and guests safe, satisfied, and supported with cleaning
-                services that pay the utmost attention to detail. Our
-                professional day porters help ensure that your facility runs
+                services to fulfill your requirements. No matter the size of{" "}
+                <a className="underline" href="/industries-we-serve/">your facility</a>, our cleaning experts can handle it. Keep <a className="underline" href="/hoa-cleaning-services/">tenants and guests</a> safe, satisfied, and supported with <a className="underline" href="/commercial-cleaning-services/">cleaning services</a> that pay the utmost attention to detail. <a className="underline" href="/about/">Our professional day porters</a> help ensure that your facility runs
                 smoothly and stays clean, so you can operate worry-free.
               </p>
             </div>
