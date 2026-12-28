@@ -21,14 +21,14 @@ const ReviewCards = () => {
     {
       name: "Carlos A.",
       review:
-        "Long Beach Janitorial was very professional and responsive when we needed them the most. And will really recommend them to anyone looking for janitorial services.",
+        <>Long Beach Janitorial was very professional and responsive when we needed them the most. And will really recommend them to anyone looking for <a className="underline" href="/janitorial-cleaning-company/">janitorial services</a>.</>,
       profilePicture: "",
       platform: "Yelp",
     },
     {
       name: "Tarick Fouz",
       review:
-        "Best company hands down!!! I have been getting cleaning service with this company for over 2 years now and I must say they are the best in SoCal!! I’m super happy with the efficiency and cleanliness the team provides! They do everything for such an affordable price. I had them clean my business as well as my apartment and they go above and beyond! Definitely recommended",
+        <>Best company hands down!!! I have been getting cleaning service with this company for over 2 years now and I must say they are the best in SoCal!! I’m super happy with the efficiency and cleanliness the team provides! They do everything for such an affordable price. I had them clean my <a className="underline" href="/office-cleaning-services/">business as well as my apartment</a> and they go above and beyond! Definitely recommended</>,
       profilePicture: "",
       platform: "Google",
     },
@@ -42,19 +42,20 @@ const ReviewCards = () => {
     {
       name: "Maggie V.",
       review:
-        "I hired Long Beach Janitorial to handle cleaning and disinfection of a triplex residential property I own as a safety precaution for my tenants. Anthony went above and beyond my expectations from scheduling, pricing and completing the job. I highly recommend Long Beach Janitorial to anyone needing these types of services, they did an excellent job!",
+        <>I hired Long Beach Janitorial to handle <a className="underline" href="/disinfection-services/">cleaning and disinfection of a triplex residential property</a> I own as a safety precaution for my tenants. Anthony went above and beyond my expectations from scheduling, pricing and completing the job. I highly recommend Long Beach Janitorial to anyone needing these types of services, they did an excellent job!</>,
       profilePicture: "",
       platform: "Yelp",
     },
     {
       name: "Calvin Williams",
       review:
-        "Long Beach Janitorial has been cleaning our offices for more than a year. Their team is very reliable and management has always responded to and quickly resolved any issue we have had. We have recommended them to several other businesses.",
+        <>Long Beach Janitorial has been <a className="underline" href="/commercial-cleaning-services/">cleaning our offices</a> for more than a year. Their team is very reliable and management has always responded to and quickly resolved any issue we have had. We have recommended them to several other businesses.</>,
       profilePicture: "",
       platform: "Google",
     },
     {
       name: "GIA El-Shaddai Long Beach Church",
+      serviceUrl: "/church-cleaning-services/",
       review:
         "I’m glad I came across Long Beach Janitorial. I’ve had issues in the past with cleaners but they provided a trustworthy experience and made sure the job was done up to my expectations. Thank you!",
       profilePicture: "",
@@ -62,6 +63,7 @@ const ReviewCards = () => {
     },
     {
       name: "St Joseph Church",
+      serviceUrl: "/church-cleaning-services/",
       review:
         "I appreciate the diligence and professionalism of Anthony and the crew member appointed to us. During these covid times they have taken the upmost care to provide the level of cleanliness and safeguarding measures needed to insure everyone's safety. The pricing is fair and we are happy with the great service!",
       profilePicture: "",
@@ -70,7 +72,7 @@ const ReviewCards = () => {
     {
       name: "Hilary V.",
       review:
-        "My law firm hired Long Beach Janitorial to do some deep cleaning/disinfection after one of our staff was diagnosed with COVID. We called several businesses for pricing and availability for professional sanitation. Long Beach Janitorial was the best pricing and was available that same day. They were great. Two guys arrived, both had sanitation equipment and sprayed down the entire office in less than an hour. We had no more issues, and lucking no additional sick employees. Thank you.",
+        <>My <a className="underline" href="/office-cleaning-services/">law firm</a> hired Long Beach Janitorial to do some <a className="underline" href="/deep-cleaning-services/">deep cleaning/disinfection</a> after one of our staff was diagnosed with COVID. We called several businesses for pricing and availability for <a className="underline" href="/deep-cleaning-services/">professional sanitation</a>. Long Beach Janitorial was the best pricing and was available that same day. They were great. Two guys arrived, both had sanitation equipment and sprayed down the entire <a className="underline" href="/office-cleaning-services/">office</a> in less than an hour. We had no more issues, and lucking no additional sick employees. Thank you.</>,
       profilePicture: "",
       platform: "Yelp",
     },
@@ -129,7 +131,11 @@ const ReviewCards = () => {
                 )}
 
                 <div>
-                  <span className="block font-bold text-gray-800">{review.name}</span>
+                  <span className="block font-bold text-gray-800">
+                    {review.serviceUrl ? (
+                      <a className="underline" href={review.serviceUrl}>{review.name}</a>
+                    ) : review.name}
+                  </span>
                 </div>
               </div>
 
